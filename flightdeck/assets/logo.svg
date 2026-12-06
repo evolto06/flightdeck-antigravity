@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- ~10% transparent margin (13px inset -> 102x102 container) for light & dark themes -->
+  <rect x="14" y="14" width="100" height="100" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="4"/>
+  <!-- Fan-out rail from top coordinator node to 3 subagent lanes -->
+  <circle cx="64" cy="32" r="6" fill="#38BDF8"/>
+  <path d="M64 38V48M64 48H36V56M64 48V56M64 48H92V56" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Three subagent cards / swimlane bars -->
+  <rect x="25" y="58" width="22" height="24" rx="5" fill="#1E293B" stroke="#4ADE80" stroke-width="2.5"/>
+  <path d="M31 70L34.5 73.5L41 66.5" stroke="#4ADE80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="53" y="58" width="22" height="24" rx="5" fill="#1E293B" stroke="#38BDF8" stroke-width="2.5"/>
+  <circle cx="64" cy="70" r="4.5" fill="#38BDF8"/>
+  <rect x="81" y="58" width="22" height="24" rx="5" fill="#1E293B" stroke="#94A3B8" stroke-width="2.5"/>
+  <circle cx="92" cy="70" r="4" stroke="#94A3B8" stroke-width="2.2"/>
+  <!-- Time-axis swimlanes at bottom -->
+  <line x1="26" y1="93" x2="72" y2="93" stroke="#4ADE80" stroke-width="4" stroke-linecap="round"/>
+  <line x1="42" y1="102" x2="102" y2="102" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+</svg>

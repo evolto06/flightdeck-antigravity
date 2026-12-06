@@ -1,0 +1,17 @@
+{
+  "name": "flightdeck-antigravity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Flightdeck subagents sidebar plugin for Google Antigravity, inspired by scasella/claude-flightdeck.",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.web.json --noEmit",
+    "build": "tsc -p tsconfig.build.json && tsc -p tsconfig.web.json",
+    "test": "node --experimental-strip-types --test tests/flightdeck.test.ts",
+    "validate": "agy plugin validate --strict ./flightdeck"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.8.2"
+  }
+}

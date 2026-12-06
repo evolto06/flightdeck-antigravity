@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "flightdeck",
+  "displayName": "Flightdeck",
+  "version": "0.1.0",
+  "description": "Live subagents sidebar dashboard inspired by claude-flightdeck: subagent cards, auto-swimlanes and SVG timeline, expandable tool calls and answers, and activity log.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Eusef Karl Blancada",
+    "url": "https://github.com/evolto06"
+  },
+  "repository": "https://github.com/evolto06/flightdeck-antigravity",
+  "license": "MIT",
+  "keywords": [
+    "subagents",
+    "dashboard",
+    "sidebar",
+    "observability",
+    "swimlanes",
+    "flightdeck"
+  ],
+  "suggestedPrompts": [
+    "Open the Flightdeck subagents sidebar for this conversation",
+    "Summarize the subagents that ran in this conversation",
+    "Spawn two parallel research subagents so I can watch them in Flightdeck"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "flightdeck_pane",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Flightdeck subagents sidecar UI for Google Antigravity"
+}
