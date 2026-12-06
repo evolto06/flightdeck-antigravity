@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src 'none'; child-src 'none'">
+  <title>Flightdeck</title>
+  <script src="/preload.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="loading" class="loading" aria-live="polite" aria-busy="true">
+    <div class="skel-bar" style="width: 48%"></div>
+    <div class="skel-grid" aria-hidden="true">
+      <div class="skel-card"></div>
+      <div class="skel-card"></div>
+    </div>
+    <p class="muted-note">Connecting to active conversation…</p>
+  </div>
+
+  <div id="deck" class="deck hidden">
+    <header class="deck-header">
+      <div class="title-row">
+        <div class="brand">
+          <span class="brand-title">FLIGHTDECK</span>
+          <span id="parent-badge" class="parent-badge"></span>
+        </div>
+        <span id="live-pill" class="live-pill" role="status">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="live-text">idle</span>
+        </span>
+      </div>
+
+      <div id="conv-subtitle" class="conv-subtitle hidden"></div>
+
+      <div class="toolbar-row">
+        <span id="agents-summary" class="agents-summary">agents · 0 total</span>
+        <div class="mode-group" role="group" aria-label="Subagent layout mode">
+          <button type="button" class="mode-btn active" data-mode="auto" aria-pressed="true" title="Cards up to 3 while they fit; swimlanes beyond">Auto</button>
+          <button type="button" class="mode-btn" data-mode="cards" aria-pressed="false" title="Always show subagent cards">Cards</button>
+          <button type="button" class="mode-btn" data-mode="lanes" aria-pressed="false" title="Always show horizontal time-axis swimlanes">Lanes</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="deck-main">
+      <section id="empty-state" class="empty-panel hidden" aria-live="polite">
+        <p id="empty-title" class="empty-title">No subagents spawned yet</p>
+        <p id="empty-desc" class="empty-desc">When this conversation delegates work via <code>invoke_subagent</code>, live cards, swimlanes, tool calls, and answers appear here automatically.</p>
+      </section>
+
+      <section id="agents-panel" class="agents-panel hidden" aria-label="Subagents">
+        <div id="rail-top" class="rail hidden" aria-hidden="true"></div>
+        <div id="cards-view" class="cards-grid hidden"></div>
+        <div id="lanes-view" class="lanes-list hidden"></div>
+        <div id="rail-bottom" class="rail rail-merge hidden" aria-hidden="true"></div>
+      </section>
+
+      <section id="expanded-panel" class="inspector hidden" aria-label="Selected subagent details"></section>
+
+      <section id="timeline-panel" class="timeline-panel hidden" aria-label="Subagent time axis">
+        <div class="section-head">
+          <span class="section-label">timeline</span>
+          <span id="timeline-span" class="section-hint"></span>
+        </div>
+        <div id="svg-wrap" class="svg-wrap"></div>
+      </section>
+
+      <section id="log-panel" class="log-panel" aria-label="Subagent activity log">
+        <div class="section-head">
+          <span id="log-title" class="section-label">subagent log</span>
+          <button id="log-clear-filter" type="button" class="text-btn hidden">Show all</button>
+        </div>
+        <div id="log-list" class="log-list" role="log" aria-live="polite"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
